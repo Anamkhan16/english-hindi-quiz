@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e3f4f8;
+  color: #07364a;
+  text-align: center;
+  padding: 40px 20px;
+}
+button {
+  background: #0a84a8;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#options button {
+  display: block;
+  margin: 10px auto;
+  min-width: 220px;
+}
+#options button.right { background: #2e9e5b; }
+#options button.wrong { background: #d64545; }
